@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Web Car</title>
+
+  <link rel="stylesheet" href="vendors/bootsrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendors/boxicons/css/boxicons.min.css">
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">ztiaz</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#header" target="_self">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portofolio" target="_self">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills" target="_self">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#timeline" target="_self">Timeline</a></li>
+        <li class="nav-item"><a class="nav-link" href="#news" target="_self">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" target="_self">Contact</a></li>
+      </ul>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="header-section" id="header">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-md-6">
+          <p class="text-red fw-semibold">Mutia Zakira</p>
+          <h1 class="header-title">Information Systems Student
+            <br class="d-none d-md-block" /> at Pamulang University
+          </h1>
+          <a href="#" class="header-skill d-inline-flex align-items-center gap-2">
+            Web Development <i class="bx bx-right-arrow-alt fs-4"></i>
+          </a> <br>
+          <a href="#" class="header-skill d-inline-flex align-items-center gap-2">
+            Web Designer <i class="bx bx-right-arrow-alt fs-4"></i>
+          </a>
+          <div class="d-flex align-items-center gap-4 mt-5">
+            <div class="d-flex align-items-center gap-2">
+              <div class="h2 header-skill fw-bold">10++</div>
+              <p class="text-secondary fs-7">Month of <br>experience </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <img src="media/header.png" class="header-img" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTOFOLIO -->
+  <section class="portofolio-section" id="portofolio">
+    <div class="container">
+      <p class="text-red fw-semibold">Portofolio</p>
+      <h2 class="section-title">My dream car, please give me one of</h2>
+
+      <div class="swiper portofolio-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Toyota-Supra.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Toyota Supra</h6>
+                <a href="#" class="text-red" data-bs-toggle="popover" title="Toyota Supra" 
+                data-bs-content="itss, itss... supraaaaah">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Subaru-BRZ-tS.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Subaru BRZ</h6>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Porsche-911-GT3-R.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Porsche 911 GT3 R</h6>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Nissan-GT-R-Nismo.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Nissan GTR Nismo</h6>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/BMW-M2.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">BMW M2</h6>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Mazda-MX-5.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Mazda MX 5</h6>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+        
+        </div>
+        <div class="d-flex align-items-center justify-content-end gap-3 mt-3">
+          <button class="btn btn-light d-flex align-items-center justify-content-center btn-next">
+            <i class="bx bx-left-arrow-alt fs-5"></i>
+          </button>
+          <button class="btn btn-light d-flex align-items-center justify-content-center btn-prev">
+            <i class="bx bx-right-arrow-alt fs-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="row align-item-center justify-content-between">
+        <div class="col-md-6">
+          <p class="text-red fw-semibold">Skills</p>
+          <h2 class="section-title text-light mb-5 ">Programing skills</h2>
+
+          <div class="mb-3">
+            <div class="d-flex align-item-center justify-content-between mb-2">
+              <p class="text-light text-uppercase fw-semibold mb-0">Mobile Programing</p>
+              <p class="text-light text-uppercase mb-0">60%</p>
+            </div>
+            <div class="progress-bar">
+              <span class="progress" style="width: 60%;"></span>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex align-item-center justify-content-between mb-2">
+              <p class="text-light text-uppercase fw-semibold mb-0">HTML</p>
+              <p class="text-light text-uppercase mb-0">70%</p>
+            </div>
+            <div class="progress-bar">
+              <span class="progress" style="width: 70%;"></span>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex align-item-center justify-content-between mb-2">
+              <p class="text-light text-uppercase fw-semibold mb-0">Java</p>
+              <p class="text-light text-uppercase mb-0">40%</p>
+            </div>
+            <div class="progress-bar">
+              <span class="progress" style="width: 40%;"></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <img src="media/header2.jpg" class="skills-img" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <p class="text-red fw-semibold">Timeline</p>
+      <h2 class="section-title">Education period</h2>
+
+      <div class="row py-3 border-button education-period-item">
+        <div class="col-md-4">August 2024 - Present</div>
+        <div class="col-md-4">Information Systems</div>
+        <div class="col-md-4">Pamulang University</div>
+      </div>
+      <div class="row py-3 border-button education-period-item">
+        <div class="col-md-4">Mei 2021 - Mei 2024</div>
+        <div class="col-md-4">Social Major</div>
+        <div class="col-md-4">SMAS Triguna Utama</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news-section" id="news">
+    <div class="container">
+      <p class="text-red fw-semibold">News</p>
+      <h2 class="section-title">My dream car latelest</h2>
+
+      <div class="swiper news-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Mini-John-Cooper-Works-GP.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Mini John Cooper</h6>
+                <p class="text-secondary fs-7">June, 28 2024 </p>
+                <a href="#" class="text-red fs-7">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Jeep-Wrangler-Rubicon.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Jeep Wrangler Rubicon</h6>
+                <p class="text-secondary fs-7">July, 08 2024 </p>
+                <a href="#" class="text-red fs-7">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Honda-Civic-Type-R.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Honda Civic Type R</h6>
+                <p class="text-secondary fs-7">May, 14 2024 </p>
+                <a href="#" class="text-red fs-7">Details</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="card">
+              <div class="card-body">
+                <img src="media/Audi-RS-E-Tron-GT.jpg" alt="" class="card-img-top rounded mb-3">
+                <h6 class="fw-semibold">Audi RS ETron GT</h6>
+                <p class="text-secondary fs-7">January, 27 2024 </p>
+                <a href="#" class="text-red">Details</a>
+              </div>
+            </div>
+          </div>
+        
+        </div>
+        <div class="d-flex align-items-center justify-content-end gap-3 mt-3">
+          <button class="btn btn-light d-flex align-items-center justify-content-center btn-next">
+            <i class="bx bx-left-arrow-alt fs-5"></i>
+          </button>
+          <button class="btn btn-light d-flex align-items-center justify-content-center btn-prev">
+            <i class="bx bx-right-arrow-alt fs-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="row align-item-center justify-content-between">
+        <div class="col-md-6">
+          <p class="text-red fw-semibold">Contact</p>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="text-secondary mb-3">
+          Please fill out the form on this secrion to contact with me. Or you 
+          can call me between 9:00 A.M. and 8:00 P.M. ET, Monday through Friday
+          </p>
+
+          <div class="d flex align-item-center gap-2 mb-3">
+            <i class="bx bx-map-pin text-red fs-5"></i>
+            <div class="mb-0">South Tangerang</div>
+          </div>
+          <div class="d flex align-item-center gap-2 mb-3">
+            <i class="bx bx-phone-call text-red fs-5"></i>
+            <div class="mb-0">+62 0851-7971-0058</div>
+          </div>
+          <div class="d flex align-item-center gap-2 mb-3">
+            <i class="bx bx-envelope text-red fs-5"></i>
+            <div class="mb-0">mutiazakira88@gmail.com</div>
+          </div>
+          <div class="d flex align-item-center gap-2 mb-3">
+            <i class="bx bxl-instagram text-red fs-5"></i>
+            <div class="mb-0">@tiazpakez</div>
+        </div>
+      </div>
+      <div class="col-md-5">
+        <h2 class="form-title">Open to feedback and suggestions</h2>
+        <form action="#">
+          <input type="text" name="name" id="name" placeholder="Name" class="form-control rounded-0 mb-2"/>
+          <input type="email" name="email" id="email" placeholder="Email" class="form-control rounded-0 mb-2"/>
+          <textarea name="body" id="body" placeholder="Message" cols="30" rows="3" class="form-control rounded-0 mb-3">
+          </textarea>
+          <button class="btn btn-red w-100">Submit</button>
+        </form>        
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-3">
+    <div class="container">
+      <p class="text-light fs-7 mb-0">Copyright &copy; Mutia Zakira. All Right Reserved</p>
+    </div>
+  </footer>
+
+  <script src="vendors/bootsrap/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".portofolio-swiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      breakpoints: {
+        768: { slidesPerView: 3 },
+        480: { slidesPerView: 1 },
+        320: { slidesPerView: 2 }
+      },
+      navigation: {
+        nextEl: ".btn-prev",
+        prevEl: ".btn-next",
+      }
+    });
+  </script>
+  <script>
+    var swiper = new Swiper(".news-swiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      breakpoints: {
+        768: { slidesPerView: 3 },
+        480: { slidesPerView: 1 },
+        320: { slidesPerView: 2 }
+      },
+      navigation: {
+        nextEl: ".btn-prev",
+        prevEl: ".btn-next",
+      }
+    });
+  </script>
+  <script>
+  var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+  var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+  return new bootstrap.Popover(popoverTriggerEl);
+});
+  </script>
+</body>
+</html>
